@@ -1,4 +1,3 @@
-_[Jump to Welcome page](https://github.com/sfbrigade/nltweets/wiki/1.-Welcome-to-the-NLTweets-Project)_ 
 # Overview
 ### About
 This project is a part of the Data Science Working Group at Code for San Francisco. It was initiated in order to provide all Code for America brigades with a tool for performing user research with Twitter data. Other DSWG projects can be found at the main GitHub repo.
@@ -12,4 +11,4 @@ Code for America brigade volunteers come with a variety of backgrounds and exper
 ## Architecture
 Envisioned as a pipeline of integrated components, we expect all research tasks will be able to use the exact same component for pulling data from Twitter (using their own API creds). Projects would choose additional components to add to the pipeline as needed to accomplish whatever task they're trying to accomplish.
 
-_[Jump to Welcome page](https://github.com/sfbrigade/nltweets/wiki/1.-Welcome-to-the-NLTweets-Project)_ 
+_[-> Welcome page](https://github.com/sfbrigade/nltweets/wiki/1.-Welcome-to-the-NLTweets-Project)_ 
