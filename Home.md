@@ -10,16 +10,9 @@ Code for America brigade volunteers come with a variety of backgrounds and exper
 ## Architecture
 Envisioned as a pipeline of integrated components, we expect all research tasks will be able to use the exact same component for pulling data from Twitter (using their own API creds). Projects would choose additional components to add to the pipeline as needed to accomplish whatever task they're trying to accomplish.
 
-## Contributing NLTweets Members
-
-|Name     |  Slack Handle   |
-|---------|-----------------|
-|[Josh Freivogel](https://github.com/frhino)| @Josh Freivogel      |
-|[Full Name](https://github.com/[github handle]) |     @janeDoe    |
-
 ## Contact
 * If you haven't joined the SF Brigade Slack, [you can do that here](http://c4sf.me/slack).  
 * Our slack channel is `#nltweets`
-* Feel free to contact team leads with any questions or if you are interested in contributing!
+* Feel free to contact @Josh Freivogel or @Vincent La on slack with any questions or if you are interested in contributing!
 
 _[-> Welcome page](https://github.com/sfbrigade/nltweets/wiki/1.-Welcome-to-the-NLTweets-Project)_ 
