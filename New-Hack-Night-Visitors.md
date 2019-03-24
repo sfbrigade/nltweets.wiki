@@ -1,5 +1,5 @@
 # Welcome, "Hack Night" Visitors!
-We created this page especially for Code for San Francisco "Hack Night" visitors checking out whether NLTweets is a project they want to help build. Below are links to places where you can learn about different aspects of the project. Feel free to read them in whatever order you like, but if you only read one thing, please make it the GitHub project wiki! If you have any questions, come talk to us, post to the #nltweets slack channel, or DM one of us. 
+We created this page especially for Code for San Francisco "Hack Night" visitors checking out whether NLTweets is a project they want to help build. Below are links to places where you can learn about different aspects of the project. Feel free to read them in whatever order you like, but if you only read one thing, please make it the GitHub project wiki! If you have any questions, come talk to us, post to the #nltweets slack channel, or DM @Josh Freivogel or @daniel.zou. When you're ready to contribute code changes, DM us with your GitHub username. 
 
 ### Project Mission and Motivation: [GitHub Wiki](https://github.com/sfbrigade/nltweets/wiki)
 
