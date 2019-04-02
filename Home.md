@@ -13,6 +13,6 @@ Envisioned as a pipeline of integrated components, we expect all research tasks 
 ## Contact
 * If you haven't joined the SF Brigade Slack, [you can do that here](http://c4sf.me/slack).  
 * Our slack channel is `#nltweets`
-* Feel free to contact @Josh Freivogel or @Vincent La on slack with any questions or if you are interested in contributing!
+* Feel free to contact @Josh Freivogel, @Vincent La, or @daniel.zou on slack with any questions or if you are interested in contributing!
 
 _[-> Welcome page](https://github.com/sfbrigade/nltweets/wiki/1.-Welcome-to-the-NLTweets-Project)_ 
